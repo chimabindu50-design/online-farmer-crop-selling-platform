@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgroConnect - Add Crop</title>
+  <link rel="stylesheet" href="../../assets/css/base/reset.css" />
+  <link rel="stylesheet" href="../../assets/css/base/variables.css" />
+  <link rel="stylesheet" href="../../assets/css/base/typography.css" />
+  <link rel="stylesheet" href="../../assets/css/layout/grid.css" />
+  <link rel="stylesheet" href="../../assets/css/components/cards.css" />
+  <link rel="stylesheet" href="../../assets/css/components/buttons.css" />
+  <link rel="stylesheet" href="../../assets/css/components/forms.css" />
+  <link rel="stylesheet" href="../../assets/css/pages/farmer.css" />
+</head>
+<body class="farmer-dashboard-page">
+  <aside class="farmer-sidebar" aria-label="Farmer sidebar navigation">
+    <header class="farmer-sidebar__brand">
+      <span aria-hidden="true">🌾</span>
+      <strong>AgroConnect</strong>
+    </header>
+
+    <nav class="farmer-sidebar__nav" aria-label="Primary navigation">
+      <ul class="farmer-sidebar__nav-list" role="list">
+        <li><a class="farmer-nav-item" href="dashboard.html">Dashboard</a></li>
+        <li><a class="farmer-nav-item" href="weather.html">Weather</a></li>
+        <li><a class="farmer-nav-item" href="schemes.html">Government Schemes</a></li>
+        <li><a class="farmer-nav-item is-active" href="add-crop.html" aria-current="page">Add Crop</a></li>
+        <li><a class="farmer-nav-item" href="listings.html">My Crops</a></li>
+        <li><a class="farmer-nav-item farmer-nav-item--logout" href="../../index.html">Logout</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="farmer-main-wrap" aria-label="Add crop page content">
+    <header class="farmer-topbar">
+      <h1>Add Crop</h1>
+      <p class="text-small">Publish your crop details for buyers</p>
+    </header>
+
+    <section class="farmer-content" aria-label="Add crop form">
+      <section class="card add-crop-card">
+        <header class="card-header">
+          <h2 class="card-title">Crop Listing Details</h2>
+          <p class="card-subtitle">Fill all fields to create a listing</p>
+        </header>
+
+        <div class="card-body">
+          <form class="form form-grid" action="#" method="post">
+            <div class="form-row">
+              <label class="form-label form-label-required" for="crop-name">Crop Name</label>
+              <input class="form-input" id="crop-name" name="cropName" type="text" placeholder="Ex: Paddy" required />
+            </div>
+
+            <div class="form-row">
+              <label class="form-label form-label-required" for="quantity">Quantity</label>
+              <input class="form-input" id="quantity" name="quantity" type="number" min="1" placeholder="Ex: 40" required />
+            </div>
+
+            <div class="form-row">
+              <label class="form-label form-label-required" for="price">Price per Quintal</label>
+              <input class="form-input" id="price" name="pricePerQuintal" type="number" min="1" placeholder="Ex: 2200" required />
+            </div>
+
+            <div class="form-row">
+              <label class="form-label form-label-required" for="location">Location</label>
+              <input class="form-input" id="location" name="location" type="text" placeholder="Ex: Erode, Tamil Nadu" required />
+            </div>
+
+            <div class="form-row form-span-2">
+              <label class="form-label" for="crop-image">Upload Image</label>
+              <input class="form-input" id="crop-image" name="cropImage" type="file" accept="image/*" />
+              <p class="form-help">UI only: image upload preview/processing is not enabled yet.</p>
+            </div>
+
+            <div class="form-row form-span-2 add-crop-actions">
+              <button class="btn btn-primary btn-lg" type="submit">Submit Crop</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

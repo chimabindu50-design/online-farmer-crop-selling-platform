@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-labelledby="title desc">
+  <title id="title">Crop image placeholder</title>
+  <desc id="desc">Stylized farmland illustration with hills and crops.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e6f5ea" />
+      <stop offset="100%" stop-color="#cdeca8" />
+    </linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#84cf98" />
+      <stop offset="100%" stop-color="#2f9e44" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#sky)" />
+  <path d="M0 270C130 230 260 320 400 280C530 240 660 300 800 250V450H0Z" fill="#aedfbb" />
+  <path d="M0 310C140 260 290 360 430 315C560 280 690 340 800 300V450H0Z" fill="url(#field)" />
+  <g stroke="#18592a" stroke-width="3" opacity="0.35">
+    <path d="M40 350Q130 310 220 350" fill="none" />
+    <path d="M220 350Q310 310 400 350" fill="none" />
+    <path d="M400 350Q490 310 580 350" fill="none" />
+    <path d="M580 350Q670 310 760 350" fill="none" />
+  </g>
+  <text x="50%" y="52%" text-anchor="middle" fill="#124524" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="34" font-weight="700">AgroConnect Crop</text>
+</svg>

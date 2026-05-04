@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgroConnect - Farmer Login</title>
+  <link rel="stylesheet" href="../../assets/css/base/reset.css" />
+  <link rel="stylesheet" href="../../assets/css/base/variables.css" />
+  <link rel="stylesheet" href="../../assets/css/base/typography.css" />
+  <link rel="stylesheet" href="../../assets/css/layout/grid.css" />
+  <link rel="stylesheet" href="../../assets/css/components/buttons.css" />
+  <link rel="stylesheet" href="../../assets/css/components/forms.css" />
+  <link rel="stylesheet" href="../../assets/css/pages/auth.css" />
+</head>
+<body class="auth-page auth-page--farmer">
+  <main class="auth-shell auth-layout__main" aria-labelledby="farmer-login-title">
+    <section class="auth-card auth-layout__card card" aria-labelledby="farmer-login-title" aria-label="Farmer login form">
+      <header class="auth-card-header auth-layout__header card-header text-center">
+        <p class="auth-brand-icon auth-layout__brand" aria-hidden="true">🌾</p>
+        <h1 id="farmer-login-title">Farmer Login</h1>
+        <p>Access your crop listings, sales insights, and farm dashboard.</p>
+      </header>
+
+      <form class="form auth-layout__form card-body" action="../farmer/dashboard.html" method="get" aria-describedby="farmer-login-help">
+        <fieldset class="auth-layout__fieldset">
+          <legend class="auth-layout__legend">Farmer account credentials</legend>
+
+          <section class="form-row auth-layout__field">
+            <label class="form-label form-label-required" for="farmer-email">Email</label>
+            <input class="form-input" id="farmer-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="farmer@agroconnect.com" required aria-required="true" />
+          </section>
+
+          <section class="form-row auth-layout__field">
+            <label class="form-label form-label-required" for="farmer-password">Password</label>
+            <input class="form-input" id="farmer-password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required aria-required="true" minlength="8" pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^A-Za-z0-9]).{8,}" title="Use at least 8 characters with uppercase, lowercase, number, and special character." />
+            <p class="form-help">Minimum 8 characters with uppercase, lowercase, number, and special character.</p>
+          </section>
+        </fieldset>
+
+        <label class="form-checkbox" for="farmer-remember-me">
+          <input id="farmer-remember-me" name="remember" type="checkbox" />
+          <span>Remember me</span>
+        </label>
+
+        <p class="form-help auth-layout__help" id="farmer-login-help">Use your registered farmer email and password to continue.</p>
+
+        <button class="btn btn-primary btn-lg auth-submit" type="submit">Login</button>
+      </form>
+
+      <footer class="auth-card-footer card-footer text-center">
+        <a class="auth-back-link" href="../../index.html">&larr; Back to role selection</a>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>

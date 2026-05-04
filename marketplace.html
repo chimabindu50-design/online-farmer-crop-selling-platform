@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgroConnect - Buyer Marketplace</title>
+  <link rel="stylesheet" href="../../assets/css/base/reset.css" />
+  <link rel="stylesheet" href="../../assets/css/base/variables.css" />
+  <link rel="stylesheet" href="../../assets/css/base/typography.css" />
+  <link rel="stylesheet" href="../../assets/css/layout/grid.css" />
+  <link rel="stylesheet" href="../../assets/css/components/cards.css" />
+  <link rel="stylesheet" href="../../assets/css/components/buttons.css" />
+  <link rel="stylesheet" href="../../assets/css/components/forms.css" />
+  <link rel="stylesheet" href="../../assets/css/pages/buyer.css" />
+</head>
+<body class="buyer-marketplace-page">
+  <main class="container buyer-marketplace" aria-label="Crop marketplace">
+    <header class="buyer-marketplace__header">
+      <h1>Crop Marketplace</h1>
+      <p>Browse fresh crop listings and connect directly with verified farmers.</p>
+    </header>
+
+    <section class="card filter-card" aria-label="Filters">
+      <section class="card-body">
+        <form class="form form-grid" action="#" method="get">
+          <fieldset class="marketplace-filter-fieldset form-span-2">
+            <legend class="marketplace-filter-legend">Marketplace filters</legend>
+
+            <section class="form-row">
+            <label class="form-label" for="crop-filter">Crop Type</label>
+            <select class="form-select" id="crop-filter" name="crop">
+              <option value="all">All Crops</option>
+              <option value="rice">Rice</option>
+              <option value="wheat">Wheat</option>
+              <option value="maize">Maize</option>
+              <option value="tomato">Tomato</option>
+            </select>
+            </section>
+
+            <section class="form-row">
+            <label class="form-label" for="location-filter">Location</label>
+            <input class="form-input" id="location-filter" name="location" type="text" placeholder="City or district" />
+            </section>
+
+            <section class="form-row">
+            <label class="form-label" for="price-filter">Max Price (₹/quintal)</label>
+            <input class="form-input" id="price-filter" name="maxPrice" type="number" min="1" placeholder="Ex: 2500" />
+            </section>
+
+            <section class="form-row filter-actions" aria-label="Filter actions">
+              <button class="btn btn-primary" type="submit">Apply Filters</button>
+            </section>
+          </fieldset>
+        </form>
+      </section>
+    </section>
+
+    <section class="crop-market-grid" aria-label="Crop listings">
+      <article class="card card-crop-listing">
+        <img class="card-media" src="../../assets/images/crops/rice.jpg" alt="Rice crop listing" />
+        <section class="card-body">
+          <h2 class="card-title">Rice</h2>
+          <p class="crop-price">₹2200 per quintal</p>
+          <div class="crop-meta">
+            <span class="crop-tag">Available Quantity: 150 quintals</span>
+            <span class="crop-tag">Location: Vijayawada, Andhra Pradesh</span>
+          </div>
+          <a class="btn btn-primary" href="crop-detail.html">Contact Farmer</a>
+        </section>
+      </article>
+
+      <article class="card card-crop-listing">
+        <img class="card-media" src="../../assets/images/crops/maize.jpg" alt="Maize (Corn) crop listing" />
+        <section class="card-body">
+          <h2 class="card-title">Maize (Corn)</h2>
+          <p class="crop-price">₹1800 per quintal</p>
+          <div class="crop-meta">
+            <span class="crop-tag">Available Quantity: 200 quintals</span>
+            <span class="crop-tag">Location: Davanagere, Karnataka</span>
+          </div>
+          <a class="btn btn-primary" href="crop-detail.html">Contact Farmer</a>
+        </section>
+      </article>
+
+      <article class="card card-crop-listing">
+        <img class="card-media" src="../../assets/images/crops/wheat.jpg" alt="Wheat crop listing" />
+        <section class="card-body">
+          <h2 class="card-title">Wheat</h2>
+          <p class="crop-price">₹2100 per quintal</p>
+          <div class="crop-meta">
+            <span class="crop-tag">Available Quantity: 120 quintals</span>
+            <span class="crop-tag">Location: Ludhiana, Punjab</span>
+          </div>
+          <a class="btn btn-primary" href="crop-detail.html">Contact Farmer</a>
+        </section>
+      </article>
+
+      <article class="card card-crop-listing">
+        <img class="card-media" src="../../assets/images/crops/sunflower.jpg" alt="Sunflower crop listing" />
+        <section class="card-body">
+          <h2 class="card-title">Sunflower</h2>
+          <p class="crop-price">₹5000 per quintal</p>
+          <div class="crop-meta">
+            <span class="crop-tag">Available Quantity: 60 quintals</span>
+            <span class="crop-tag">Location: Solapur, Maharashtra</span>
+          </div>
+          <a class="btn btn-primary" href="crop-detail.html">Contact Farmer</a>
+        </section>
+      </article>
+
+      <article class="card card-crop-listing">
+        <img class="card-media" src="../../assets/images/crops/cotton.jpg" alt="Cotton crop listing" />
+        <section class="card-body">
+          <h2 class="card-title">Cotton</h2>
+          <p class="crop-price">₹6200 per quintal</p>
+          <div class="crop-meta">
+            <span class="crop-tag">Available Quantity: 90 quintals</span>
+            <span class="crop-tag">Location: Warangal, Telangana</span>
+          </div>
+          <a class="btn btn-primary" href="crop-detail.html">Contact Farmer</a>
+        </section>
+      </article>
+
+      <article class="card card-crop-listing">
+        <img class="card-media" src="../../assets/images/crops/tomatoes.jpg" alt="Tomatoes crop listing" />
+        <section class="card-body">
+          <h2 class="card-title">Tomatoes</h2>
+          <p class="crop-price">₹1200 per quintal</p>
+          <div class="crop-meta">
+            <span class="crop-tag">Available Quantity: 75 quintals</span>
+            <span class="crop-tag">Location: Kolar, Karnataka</span>
+          </div>
+          <a class="btn btn-primary" href="crop-detail.html">Contact Farmer</a>
+        </section>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

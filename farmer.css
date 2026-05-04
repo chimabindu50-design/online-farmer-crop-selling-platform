@@ -1,0 +1,328 @@
+.farmer-dashboard-page {
+  background-color: var(--color-bg-app);
+  color: var(--color-text-primary);
+}
+
+.farmer-sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: 260px;
+  padding: var(--space-5);
+  background: linear-gradient(180deg, var(--color-primary-900), var(--color-primary-700));
+  box-shadow: var(--shadow-md);
+  z-index: 20;
+  display: grid;
+  align-content: start;
+  gap: var(--space-6);
+}
+
+.farmer-sidebar__brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-text-inverse);
+  font-size: var(--font-size-lg);
+}
+
+.farmer-sidebar__nav {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.farmer-sidebar__nav-list {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.farmer-nav-item {
+  display: block;
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  color: var(--color-primary-100);
+  font-weight: var(--font-weight-medium);
+  transition: background-color var(--transition-base), color var(--transition-base);
+}
+
+.farmer-nav-item:hover {
+  background-color: var(--color-overlay-light);
+  color: var(--color-text-inverse);
+}
+
+.farmer-nav-item.is-active {
+  background-color: var(--color-primary-500);
+  color: var(--color-text-inverse);
+}
+
+.farmer-nav-item--logout {
+  margin-top: var(--space-2);
+  color: var(--color-accent-yellow-300);
+}
+
+.farmer-main-wrap {
+  margin-left: 260px;
+  min-height: 100vh;
+}
+
+.farmer-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: var(--color-bg-surface);
+  border-bottom: 1px solid var(--color-border-subtle);
+  padding: var(--space-4) var(--space-6);
+  box-shadow: var(--shadow-xs);
+}
+
+.farmer-topbar h1 {
+  margin-bottom: var(--space-1);
+  color: var(--color-primary-800);
+}
+
+.farmer-content {
+  padding: var(--space-6);
+  display: grid;
+  gap: var(--space-4);
+}
+
+.farmer-hero {
+  min-height: 280px;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("https://images.unsplash.com/photo-1471193945509-9ad0617afabf");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: grid;
+  align-items: end;
+}
+
+.farmer-hero__content {
+  padding: var(--space-6);
+  display: grid;
+  gap: var(--space-2);
+}
+
+.farmer-hero__content h2,
+.farmer-hero__content p {
+  color: var(--color-text-inverse);
+}
+
+.farmer-dashboard__stats {
+  margin-bottom: var(--space-4);
+}
+
+.farmer-dashboard__panels {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+.farmer-dashboard__highlights,
+.farmer-dashboard__actions {
+  height: 100%;
+}
+
+@media (min-width: 1024px) {
+  .farmer-dashboard__panels {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+.farmer-content .btn {
+  width: fit-content;
+}
+
+@media (max-width: 960px) {
+  .farmer-sidebar {
+    position: sticky;
+    inset: 0;
+    width: 100%;
+    border-bottom-left-radius: var(--radius-lg);
+    border-bottom-right-radius: var(--radius-lg);
+    padding: var(--space-4);
+    gap: var(--space-4);
+  }
+
+  .farmer-sidebar__nav {
+    display: block;
+  }
+
+  .farmer-sidebar__nav-list {
+    display: flex;
+    gap: var(--space-2);
+    overflow-x: auto;
+    scrollbar-width: thin;
+    padding-bottom: var(--space-1);
+  }
+
+  .farmer-sidebar__nav-list li {
+    flex: 0 0 auto;
+  }
+
+  .farmer-nav-item {
+    white-space: nowrap;
+  }
+
+  .farmer-main-wrap {
+    margin-left: 0;
+  }
+
+  .farmer-topbar {
+    padding: var(--space-4);
+  }
+
+  .farmer-content {
+    padding: var(--space-4);
+  }
+}
+
+@media (max-width: 560px) {
+  .farmer-sidebar__nav-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    overflow-x: visible;
+  }
+
+  .farmer-topbar h1 {
+    font-size: var(--font-size-2xl);
+  }
+
+  .farmer-hero {
+    min-height: 250px;
+  }
+
+  .farmer-hero__content {
+    padding: var(--space-4);
+  }
+}
+
+.weather-summary-card {
+  border-left: 5px solid var(--color-primary-500);
+}
+
+.weather-summary-inner {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--space-4);
+  align-items: center;
+}
+
+.weather-location {
+  margin-top: var(--space-1);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+
+.weather-note {
+  margin-top: var(--space-2);
+}
+
+.weather-metrics-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+.weather-metric-card .card-body {
+  text-align: center;
+  gap: var(--space-2);
+}
+
+.weather-icon {
+  width: 42px;
+  height: 42px;
+  margin-inline: auto;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-full);
+  background-color: var(--color-primary-100);
+  font-size: var(--font-size-xl);
+}
+
+.weather-icon--large {
+  width: 68px;
+  height: 68px;
+  font-size: var(--font-size-3xl);
+}
+
+.weather-metric-label {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+.weather-metric-value {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary-700);
+  line-height: var(--line-height-tight);
+}
+
+@media (min-width: 640px) {
+  .weather-metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .weather-summary-inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
+
+.schemes-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+.scheme-card {
+  border-left: 5px solid var(--color-primary-500);
+}
+
+.scheme-card .card-body {
+  gap: var(--space-4);
+}
+
+.scheme-section-title {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-primary-700);
+  margin-bottom: var(--space-1);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.scheme-card .card-footer {
+  display: flex;
+  justify-content: flex-end;
+}
+
+@media (min-width: 960px) {
+  .schemes-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.add-crop-card {
+  width: min(100%, 860px);
+}
+
+.add-crop-card .card-body {
+  gap: var(--space-4);
+}
+
+.add-crop-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+@media (max-width: 560px) {
+  .add-crop-actions {
+    justify-content: stretch;
+  }
+
+  .add-crop-actions .btn {
+    width: 100%;
+  }
+}

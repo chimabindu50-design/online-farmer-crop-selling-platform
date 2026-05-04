@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgroConnect - Government Schemes</title>
+  <link rel="stylesheet" href="../../assets/css/base/reset.css" />
+  <link rel="stylesheet" href="../../assets/css/base/variables.css" />
+  <link rel="stylesheet" href="../../assets/css/base/typography.css" />
+  <link rel="stylesheet" href="../../assets/css/layout/grid.css" />
+  <link rel="stylesheet" href="../../assets/css/components/cards.css" />
+  <link rel="stylesheet" href="../../assets/css/components/buttons.css" />
+  <link rel="stylesheet" href="../../assets/css/pages/farmer.css" />
+</head>
+<body class="farmer-dashboard-page">
+  <aside class="farmer-sidebar" aria-label="Farmer sidebar navigation">
+    <header class="farmer-sidebar__brand">
+      <span aria-hidden="true">🌾</span>
+      <strong>AgroConnect</strong>
+    </header>
+
+    <nav class="farmer-sidebar__nav" aria-label="Primary navigation">
+      <ul class="farmer-sidebar__nav-list" role="list">
+        <li><a class="farmer-nav-item" href="dashboard.html">Dashboard</a></li>
+        <li><a class="farmer-nav-item" href="weather.html">Weather</a></li>
+        <li><a class="farmer-nav-item is-active" href="schemes.html" aria-current="page">Government Schemes</a></li>
+        <li><a class="farmer-nav-item" href="add-crop.html">Add Crop</a></li>
+        <li><a class="farmer-nav-item" href="listings.html">My Crops</a></li>
+        <li><a class="farmer-nav-item farmer-nav-item--logout" href="../../index.html">Logout</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="farmer-main-wrap" aria-label="Government schemes page content">
+    <header class="farmer-topbar">
+      <h1>Government Schemes</h1>
+      <p class="text-small">Explore support programs available for farmers</p>
+    </header>
+
+    <section class="farmer-content" aria-label="Government schemes listing">
+      <section class="schemes-grid" aria-label="Schemes cards">
+        <article class="card scheme-card">
+          <header class="card-header">
+            <h2 class="card-title">PM-KISAN Samman Nidhi</h2>
+            <p class="card-subtitle">Direct income support for eligible farmer families</p>
+          </header>
+          <div class="card-body">
+            <section>
+              <h3 class="scheme-section-title">Eligibility</h3>
+              <p>Small and marginal landholding farmer families with valid land records.</p>
+            </section>
+            <section>
+              <h3 class="scheme-section-title">Benefits</h3>
+              <p>Annual financial assistance disbursed in installments to support farming expenses.</p>
+            </section>
+          </div>
+          <footer class="card-footer">
+            <a class="btn btn-primary" href="#">Read More</a>
+          </footer>
+        </article>
+
+        <article class="card scheme-card">
+          <header class="card-header">
+            <h2 class="card-title">Pradhan Mantri Fasal Bima Yojana</h2>
+            <p class="card-subtitle">Crop insurance coverage against natural risks</p>
+          </header>
+          <div class="card-body">
+            <section>
+              <h3 class="scheme-section-title">Eligibility</h3>
+              <p>Farmers cultivating notified crops in notified areas, including tenant farmers.</p>
+            </section>
+            <section>
+              <h3 class="scheme-section-title">Benefits</h3>
+              <p>Insurance support for crop loss due to drought, floods, pests, and other calamities.</p>
+            </section>
+          </div>
+          <footer class="card-footer">
+            <a class="btn btn-primary" href="#">Read More</a>
+          </footer>
+        </article>
+
+        <article class="card scheme-card">
+          <header class="card-header">
+            <h2 class="card-title">Soil Health Card Scheme</h2>
+            <p class="card-subtitle">Scientific soil testing and nutrient recommendations</p>
+          </header>
+          <div class="card-body">
+            <section>
+              <h3 class="scheme-section-title">Eligibility</h3>
+              <p>All registered farmers seeking periodic soil testing for their cultivated land.</p>
+            </section>
+            <section>
+              <h3 class="scheme-section-title">Benefits</h3>
+              <p>Personalized fertilizer guidance to improve productivity and reduce input cost.</p>
+            </section>
+          </div>
+          <footer class="card-footer">
+            <a class="btn btn-primary" href="#">Read More</a>
+          </footer>
+        </article>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

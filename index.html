@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>AgroConnect - Role Selection</title>
+	<link rel="stylesheet" href="assets/css/base/reset.css" />
+	<link rel="stylesheet" href="assets/css/base/variables.css" />
+	<link rel="stylesheet" href="assets/css/base/typography.css" />
+	<link rel="stylesheet" href="assets/css/layout/grid.css" />
+	<link rel="stylesheet" href="assets/css/components/buttons.css" />
+	<link rel="stylesheet" href="assets/css/components/cards.css" />
+	<link rel="stylesheet" href="assets/css/pages/home.css" />
+</head>
+<body class="role-select-page">
+	<main class="role-select role-select__main" aria-labelledby="role-select-title">
+		<header class="role-select__header text-center">
+			<h1 id="role-select-title">Welcome to AgroConnect</h1>
+			<p>Choose your role to continue.</p>
+		</header>
+
+		<nav class="role-select__grid role-grid" aria-label="Role selection">
+			<article class="card card-stat role-select__card" aria-labelledby="role-farmer-title">
+				<section class="card-body text-center role-select__card-body">
+					<h2 class="card-title" id="role-farmer-title">Farmer</h2>
+					<a class="btn btn-primary" href="pages/auth/login.html">Login as Farmer</a>
+				</section>
+			</article>
+			<article class="card card-stat role-select__card" aria-labelledby="role-buyer-title">
+				<section class="card-body text-center role-select__card-body">
+					<h2 class="card-title" id="role-buyer-title">Buyer</h2>
+					<a class="btn btn-primary" href="pages/auth/register.html">Login as Buyer</a>
+				</section>
+			</article>
+		</nav>
+	</main>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgroConnect - Weather</title>
+  <link rel="stylesheet" href="../../assets/css/base/reset.css" />
+  <link rel="stylesheet" href="../../assets/css/base/variables.css" />
+  <link rel="stylesheet" href="../../assets/css/base/typography.css" />
+  <link rel="stylesheet" href="../../assets/css/layout/grid.css" />
+  <link rel="stylesheet" href="../../assets/css/components/cards.css" />
+  <link rel="stylesheet" href="../../assets/css/components/buttons.css" />
+  <link rel="stylesheet" href="../../assets/css/pages/farmer.css" />
+</head>
+<body class="farmer-dashboard-page">
+  <aside class="farmer-sidebar" aria-label="Farmer sidebar navigation">
+    <header class="farmer-sidebar__brand">
+      <span aria-hidden="true">🌾</span>
+      <strong>AgroConnect</strong>
+    </header>
+
+    <nav class="farmer-sidebar__nav" aria-label="Primary navigation">
+      <ul class="farmer-sidebar__nav-list" role="list">
+        <li><a class="farmer-nav-item" href="dashboard.html">Dashboard</a></li>
+        <li><a class="farmer-nav-item is-active" href="weather.html" aria-current="page">Weather</a></li>
+        <li><a class="farmer-nav-item" href="schemes.html">Government Schemes</a></li>
+        <li><a class="farmer-nav-item" href="add-crop.html">Add Crop</a></li>
+        <li><a class="farmer-nav-item" href="listings.html">My Crops</a></li>
+        <li><a class="farmer-nav-item farmer-nav-item--logout" href="../../index.html">Logout</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="farmer-main-wrap" aria-label="Weather page content">
+    <header class="farmer-topbar">
+      <h1>Weather Information</h1>
+      <p class="text-small">Static weather snapshot for today</p>
+    </header>
+
+    <section class="farmer-content" aria-label="Weather content">
+      <section class="card weather-summary-card" aria-label="Weather summary">
+        <div class="card-body weather-summary-inner">
+          <div class="weather-icon weather-icon--large" aria-hidden="true">⛅</div>
+          <div>
+            <h2 class="card-title">Partly Cloudy</h2>
+            <p class="weather-location">Coimbatore, Tamil Nadu</p>
+            <p class="weather-note">Good conditions for field inspection and irrigation planning.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="weather-metrics-grid" aria-label="Weather metrics">
+        <article class="card weather-metric-card">
+          <div class="card-body">
+            <div class="weather-icon" aria-hidden="true">🌡️</div>
+            <p class="weather-metric-label">Temperature</p>
+            <p class="weather-metric-value">29°C</p>
+          </div>
+        </article>
+
+        <article class="card weather-metric-card">
+          <div class="card-body">
+            <div class="weather-icon" aria-hidden="true">💧</div>
+            <p class="weather-metric-label">Humidity</p>
+            <p class="weather-metric-value">68%</p>
+          </div>
+        </article>
+
+        <article class="card weather-metric-card">
+          <div class="card-body">
+            <div class="weather-icon" aria-hidden="true">🌬️</div>
+            <p class="weather-metric-label">Wind Speed</p>
+            <p class="weather-metric-value">14 km/h</p>
+          </div>
+        </article>
+
+        <article class="card weather-metric-card">
+          <div class="card-body">
+            <div class="weather-icon" aria-hidden="true">🌧️</div>
+            <p class="weather-metric-label">Rain Probability</p>
+            <p class="weather-metric-value">35%</p>
+          </div>
+        </article>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

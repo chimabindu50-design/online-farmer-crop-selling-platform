@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgroConnect - Farmer Dashboard</title>
+  <link rel="stylesheet" href="../../assets/css/base/reset.css" />
+  <link rel="stylesheet" href="../../assets/css/base/variables.css" />
+  <link rel="stylesheet" href="../../assets/css/base/typography.css" />
+  <link rel="stylesheet" href="../../assets/css/layout/grid.css" />
+  <link rel="stylesheet" href="../../assets/css/components/cards.css" />
+  <link rel="stylesheet" href="../../assets/css/components/buttons.css" />
+  <link rel="stylesheet" href="../../assets/css/pages/farmer.css" />
+</head>
+<body class="farmer-dashboard-page">
+  <aside class="farmer-sidebar farmer-dashboard__sidebar" aria-label="Farmer sidebar navigation">
+    <header class="farmer-sidebar__brand">
+      <span aria-hidden="true">🌾</span>
+      <strong>AgroConnect</strong>
+    </header>
+
+    <nav class="farmer-sidebar__nav" aria-label="Primary navigation">
+      <ul class="farmer-sidebar__nav-list" role="list">
+        <li><a class="farmer-nav-item is-active" href="dashboard.html" aria-current="page">Dashboard</a></li>
+        <li><a class="farmer-nav-item" href="weather.html">Weather</a></li>
+        <li><a class="farmer-nav-item" href="schemes.html">Government Schemes</a></li>
+        <li><a class="farmer-nav-item" href="add-crop.html">Add Crop</a></li>
+        <li><a class="farmer-nav-item" href="listings.html">My Crops</a></li>
+        <li><a class="farmer-nav-item farmer-nav-item--logout" href="../../index.html">Logout</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="farmer-main-wrap farmer-dashboard__main" aria-label="Farmer dashboard content">
+    <header class="farmer-topbar farmer-dashboard__header">
+      <h1>Farmer Dashboard</h1>
+      <p class="text-small">Overview of your crops, weather, and opportunities</p>
+    </header>
+
+    <section class="farmer-content farmer-dashboard__content" aria-label="Dashboard sections">
+      <section class="farmer-hero" aria-label="Welcome banner">
+        <div class="farmer-hero__content">
+          <h2>Welcome Back, Farmer</h2>
+          <p>Track weather updates, publish crops, and manage your marketplace activity.</p>
+        </div>
+      </section>
+
+      <section class="dashboard-grid farmer-dashboard__stats" aria-label="Quick stats">
+        <article class="card card-stat dashboard-main">
+          <section class="card-body">
+            <header class="stat-row">
+              <span class="stat-label">Active Crop Listings</span>
+              <span class="stat-trend">+12% this week</span>
+            </header>
+            <p class="stat-value">24</p>
+          </section>
+        </article>
+
+        <article class="card card-stat dashboard-side">
+          <section class="card-body">
+            <header class="stat-row">
+              <span class="stat-label">Pending Buyer Requests</span>
+              <span class="stat-trend">5 new</span>
+            </header>
+            <p class="stat-value">18</p>
+          </section>
+        </article>
+      </section>
+
+      <section class="farmer-dashboard__panels" aria-label="Actions and updates">
+        <article class="card farmer-dashboard__highlights">
+            <header class="card-header">
+              <h2 class="card-title">Today’s Highlights</h2>
+            </header>
+            <section class="card-body">
+              <p>Weather conditions are favorable for irrigation in your region.</p>
+              <p>Two new government schemes are available for seed subsidies.</p>
+              <a class="btn btn-primary" href="add-crop.html">Add New Crop</a>
+            </section>
+        </article>
+
+        <article class="card farmer-dashboard__actions">
+            <header class="card-header">
+              <h2 class="card-title">Quick Actions</h2>
+            </header>
+            <section class="card-body">
+              <a class="btn btn-primary" href="weather.html">View Weather</a>
+              <a class="btn btn-primary" href="listings.html">My Crops</a>
+            </section>
+        </article>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

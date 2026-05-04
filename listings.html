@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgroConnect - My Crops</title>
+  <link rel="stylesheet" href="../../assets/css/base/reset.css" />
+  <link rel="stylesheet" href="../../assets/css/base/variables.css" />
+  <link rel="stylesheet" href="../../assets/css/base/typography.css" />
+  <link rel="stylesheet" href="../../assets/css/layout/grid.css" />
+  <link rel="stylesheet" href="../../assets/css/components/cards.css" />
+  <link rel="stylesheet" href="../../assets/css/components/buttons.css" />
+  <link rel="stylesheet" href="../../assets/css/pages/farmer.css" />
+</head>
+<body class="farmer-dashboard-page">
+  <aside class="farmer-sidebar" aria-label="Farmer sidebar navigation">
+    <header class="farmer-sidebar__brand">
+      <span aria-hidden="true">🌾</span>
+      <strong>AgroConnect</strong>
+    </header>
+
+    <nav class="farmer-sidebar__nav" aria-label="Primary navigation">
+      <ul class="farmer-sidebar__nav-list" role="list">
+        <li><a class="farmer-nav-item" href="dashboard.html">Dashboard</a></li>
+        <li><a class="farmer-nav-item" href="weather.html">Weather</a></li>
+        <li><a class="farmer-nav-item" href="schemes.html">Government Schemes</a></li>
+        <li><a class="farmer-nav-item" href="add-crop.html">Add Crop</a></li>
+        <li><a class="farmer-nav-item is-active" href="listings.html" aria-current="page">My Crops</a></li>
+        <li><a class="farmer-nav-item farmer-nav-item--logout" href="../../index.html">Logout</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="farmer-main-wrap" aria-label="My crops page content">
+    <header class="farmer-topbar">
+      <h1>My Crops</h1>
+      <p class="text-small">View and manage your active crop listings</p>
+    </header>
+
+    <section class="farmer-content" aria-label="Crop listing overview">
+      <section class="card">
+        <header class="card-header">
+          <h2 class="card-title">Active Listings</h2>
+        </header>
+        <section class="card-body">
+          <p>You currently have 24 active crop listings in the marketplace.</p>
+          <a class="btn btn-primary" href="add-crop.html">Add New Crop</a>
+        </section>
+      </section>
+    </section>
+  </main>
+</body>
+</html>
